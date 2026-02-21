@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Moja strona</title>
+    <style>
+        body {
+            background-color: hsl(30, 54%, 90%);
+            margin: 100px 0;
+            display: flex;
+            justify-content: center;
+        }
+        div{
+            max-width: 600px;
+            padding: 25px;
+            display: flex;
+            flex-direction: column;
+            background-color: white;
+            border-radius: 20px;
+            gap:10px;
+        }
+        hr {
+            border: none;                    
+            height: 1px;                    
+            background-color: hsl(30, 10%, 80%);
+            margin: 25px 0;                  
+        }
+        nav {
+            background-color: hsl(330, 100%, 98%);
+            border-radius: 10px;
+            padding: 20px;
+            margin-top: 20px;
+            
+        }
+        img {
+            width: 100%;
+            border-radius: 10px;
+        }
+        p {
+            margin: 0;
+            padding: 0;
+            color: hsl(30, 10%, 34%);
+            font-size: 16px;
+            font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif ;
+        }
+        ul, ol, tr {
+            margin: 0;
+            padding: 0;
+            padding-left: 20px;
+            color:hsl(30, 10%, 34%);
+        }
+        h2 {
+            color: hsl(14, 45%, 36%);
+        }
+        #p1 {
+            font-weight: 400;
+        }
+        #p2 {
+            font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            font-size: 18px;
+            font-weight: 700px;
+            color: hsl(332, 51%, 32%);
+        }
+        #ul1 li {
+            padding-top:10px ;
+            padding-left: 15px;
+            font-size: 14px;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  
+        }
+        #ul2 li {
+            padding-top: 10px;
+            padding-left: 15px;
+            font-size: 16px;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        }
+        ol li {
+            padding-left: 15px;
+            padding-bottom: 10px;
+            font-size: 15px;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        }
+        .td1 {
+            color: hsl(14, 45%, 36%);
+            font-weight: 700;
+        }
+        td {
+            padding-top: 10px;
+            padding-bottom: 10px;
+            border-bottom: 1px solid hsl(30, 10%, 80%);
+        }
+    </style>
+</head>
+<body>
+    <div>
+        <img src="image-omelette.jpeg" alt="omlet">
+        <h1>Simple Omelette Recipe</h1>
+        <p id="p1">An easy and quick dish,perfect for any meal.This classic omelette combies beaten eggs cooked to perfection,optionally filled with your choice of cheese,vegetables,or meats.</p>
+        <nav>
+            <p id="p2"><b>Preparation time</b></p>
+            <ul id="ul1">
+                <li><b>Total:</b>Approximately 10 minutes</li>
+                <li><b>Preparation:</b>5 minutes</li>
+                <li><b>Cooking:</b>5 minutes</li>
+            </ul>
+        </nav>
+        <h2 id="h21">Ingredients</h2>
+        <ul id="ul2">
+            <li>2-3 large eggs</li>
+            <li>Salt,to taste</li>
+            <li>Pepper,to taste</li>
+            <li>1 tablespoon f butter or oil</li>
+            <li>Optional fillings: cheese,diced vegetables,cooked meats,herbs</li>
+        </ul>
+        <hr>
+        <h2 id="h22">Instructions</h2>
+        <ol>
+            <li><b>Beat the eggs:</b> In a bowl, beat the eggs with a pinch of salt and pepper until they are well mixed. You can add a tablespoon of water or milk for a fluffier texture</li>
+            <li><b>Heat the pan:</b> Place a non-stick frying pan over medium heat and add butter or oil.</li>
+            <li><b>Cook the omelette:</b> Once the butter is melted and bubbling, pour in the eggs. Tilt the pan to ensure the eggs evenly coat the surface.</li>
+            <li><b>Add fillings (optional):</b> When the eggs begin to set at the edges but are still slightly runny in the middle, sprinkle your chosen fillings over one half of the omelette.</li>
+            <li><b>Fold and serve:</b> As the omelette continues to cook, carefully lift one edge and fold it over the fillings. Let it cook for another minute, then slide it onto a plate.</li>
+            <li><b>Enjoy:</b> Serve hot, with additional salt and pepper if needed.</li>
+        </ol>
+        <hr>
+        <h2 id="h23">Nutrition</h2>
+        <p id="p3">The table below shows nutritional volues per serving without the additional fillings</p>
+        <table>
+            <tr>
+                <td>Calories</td>
+                <td class="td1">277kcal</td>
+            </tr>
+            <tr>
+                <td>Carbs</td>
+                <td class="td1">0g</td>
+            </tr>
+            <tr>
+                <td>Protein</td>
+                <td class="td1">20g</td>
+            </tr>
+            <tr>
+                <td>Fat</td>
+                <td class="td1">22g</td>
+            </tr>
+        </table>
+    </div>
+    
+</body>
+</html>
